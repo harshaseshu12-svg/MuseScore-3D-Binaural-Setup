@@ -12,7 +12,7 @@ Bring full 3D headphone panning and automated circular orbits into **MuseScore S
 
 ---
 
-## Step 1: Download & Install the 4 Free Tools
+## Step 1: Download & Install the 5 Free Tools
 1. **[MuseScore Studio](https://musescore.org)** — Free notation & playback host.
 2. **[dearVR PRO 2](https://sennheiser.com)** *(by Dear Reality / Sennheiser)* — Free 3D binaural spatializer plugin (VST3/AU).
 3. **[Kushview Element](https://kushview.net)** — Free modular VST3/AU wrapper (`KV-Element-FX`) that hosts `dearVR PRO 2` and the LFO inside MuseScore.
