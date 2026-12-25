@@ -13,7 +13,7 @@ Automate up to **32 independent 3D sound objects** across **Azimuth**, **Elevati
 2.    [dearVR PRO 2](sennheiser.com) — Free 3D binaural spatializer plugin (VST3/AU).
 3.    [Kushview Element](kushview.net/element) — Free modular plugin host (`KV-Element-FX`).
 4.    [BlackHole 2ch](existential.audio/blackhole) or (brew install blackhole-2ch) — Free macOS virtual audio driver for real-time capture.
-5.    [Spatial World Automator] - Provided in the files within this repository.
+5.    [Spatial World Automator](https://github.com/harshaseshu12-svg/MuseScore-3D-Binaural-Setup/blob/main/README.md#what-is-included) - Provided in the files within this repository.
 
 macOS Gatekeeper tip: if macOS blocks the unsigned app, run `xattr -cr "/Applications/Spatial World Automator.app"` in Terminal.
 
