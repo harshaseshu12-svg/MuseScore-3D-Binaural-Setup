@@ -9,11 +9,11 @@ Automate up to **32 independent 3D sound objects** across **Azimuth**, **Elevati
 * **`dem-dlb-atmos-p1.mscz`**: Demo MuseScore Studio project set up for binaural playback.
 
 ## Step 1: Install the Free Software
-1. **MuseScore Studio** (`musescore.org`) — Free notation host.
-2. **dearVR PRO 2** (`sennheiser.com`) — Free 3D binaural spatializer plugin (VST3/AU).
-3. **Kushview Element** (`kushview.net/element`) — Free modular plugin host (`KV-Element-FX`).
-4. **BlackHole 2ch** (`existential.audio/blackhole` or `brew install blackhole-2ch`) — Free macOS virtual audio driver for real-time capture.
-5. **Spatial World Automator** (`Spatial-World-Automator.dmg`) — Drag into **Applications** from the `.dmg` in this repo.
+1.    [MuseScore Studio](musescore.org) — Free notation host.
+2.    [dearVR PRO 2](sennheiser.com) — Free 3D binaural spatializer plugin (VST3/AU).
+3.    [Kushview Element](kushview.net/element) — Free modular plugin host (`KV-Element-FX`).
+4.    [BlackHole 2ch](existential.audio/blackhole) or (brew install blackhole-2ch) — Free macOS virtual audio driver for real-time capture.
+5.    [Spatial World Automator] - Provided in the files within this repository.
 
 macOS Gatekeeper tip: if macOS blocks the unsigned app, run `xattr -cr "/Applications/Spatial World Automator.app"` in Terminal.
 
