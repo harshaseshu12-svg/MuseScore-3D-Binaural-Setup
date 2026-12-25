@@ -1,5 +1,5 @@
 # MuseScore-3D-Binaural-Setup-MACOS
-This repo will teach you. run a full 3D binaural workflow in MuseScore Studio. It is preferable to use the latest versions of all software.
+This repo will teach you how to run a full 3D binaural workflow in MuseScore Studio. It is preferable to use the latest versions of all software.
 
 
 # Free 3D Binaural Spatial Audio Kit for MuseScore Studio (macOS)
