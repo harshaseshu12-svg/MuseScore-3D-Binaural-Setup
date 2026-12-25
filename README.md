@@ -15,7 +15,15 @@ Automate up to **32 independent 3D sound objects** across **Azimuth**, **Elevati
 4.    [BlackHole 2ch](existential.audio/blackhole) or (brew install blackhole-2ch) — Free macOS virtual audio driver for real-time capture.
 5.    [Spatial World Automator](https://github.com/harshaseshu12-svg/MuseScore-3D-Binaural-Setup/blob/main/README.md#what-is-included) — Provided in the files within this repository.
 
-macOS Gatekeeper tip: if macOS blocks the unsigned app, run `xattr -cr "/Applications/Spatial World Automator.app"` in Terminal.
+> **macOS Gatekeeper Tip:** Because `Spatial World Automator.app` (and un-notarized third-party plugins like NULL JSFX) are unsigned, macOS may block them on first launch. Open **Terminal** (`Cmd + Space` → `Terminal`) and run:
+> ```bash
+> xattr -cr "/Applications/Spatial World Automator.app"
+> ```
+> If you also installed the optional `MIDI LFO (NULL JSFX)` plugin, clear its quarantine flag too:
+> ```bash
+> sudo xattr -cr "/Library/Audio/Plug-Ins/VST3/NULL JSFX"
+> ```
+
 
 ## Step 2: Set Up Dual Virtual MIDI Buses
 1. Open **Audio MIDI Setup** (`Cmd + Space` → `Audio MIDI Setup`) and press `Cmd + 2` for **MIDI Studio**.
