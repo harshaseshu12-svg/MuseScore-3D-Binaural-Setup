@@ -82,7 +82,7 @@ Because MuseScore Studio renders offline exports faster than real time (which br
 
 * **Recorded audio has clicks, pops, or no sound in QuickTime:**
   * Confirm **BlackHole 2ch** is selected as both the **Output Device** in MuseScore Studio and the microphone input in QuickTime Player.
-  * If you hear crackles during playback, open **MuseScore Studio > Settings > Audio & MIDI** and increase the **Buffer Size** (e.g., to `512` or `1024` samples) to give the spatializer plugins extra processing headroom.
+  * If you hear crackles during playback, open **MuseScore Studio > Settings > Audio & MIDI** and increase the **Buffer Size** (e.g., to `512` or `1024` samples) to give the spatializer plugins extra processing headroom. Also check that your MuseScore project does not crackle on its own during normal playback - if it does, then turn down the master volume slider.
   * Remember to switch MuseScore's Output Device back to your headphones when you are done recording, as BlackHole routes audio silently to QuickTime.
 ## Thanks to the free open-source tools that made this possible:
     Thanks to the creators of:
