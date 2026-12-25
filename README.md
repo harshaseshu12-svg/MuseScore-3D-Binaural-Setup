@@ -13,11 +13,12 @@ Bring full 3D headphone panning and automated circular orbits into **MuseScore S
 ---
 
 ## Step 1: Download & Install the 5 Free Tools
-1. **[MuseScore Studio](https://musescore.org)** — Free notation & playback host.
-2. **[dearVR PRO 2](https://sennheiser.com)** *(by Dear Reality / Sennheiser)* — Free 3D binaural spatializer plugin (VST3/AU).
-3. **[Kushview Element](https://kushview.net)** — Free modular VST3/AU wrapper (`KV-Element-FX`) that hosts `dearVR PRO 2` and the LFO inside MuseScore.
-4. **[MIDI LFO (NULL JSFX)](https://github.com)** — Free open-source VST3 LFO generator that drives the continuous 360° orbit.
-5. **[BlackHole 2ch](https://existential.audio)** — Free virtual audio loopback driver used to record MuseScore's live 3D playback in real time.
+
+1. **[MuseScore Studio](https://musescore.org/en/download)** — Free notation software (also available via [MuseHub](https://www.musehub.com/app/musescore-studio)).
+2. **[dearVR PRO 2](https://www.sennheiser.com/en-us/immersive/dear-reality)** — Free 3D spatializer plugin from Sennheiser via newsletter signup (VST3/AU).
+3. **[Kushview Element](https://kushview.net/element/download/)** — Free modular plugin wrapper (`KV-Element-FX`) on the Public tier or [GitHub](https://github.com/kushview/element).
+4. **[MIDI LFO (NULL JSFX)](https://github.com/koulaxizis/null-jsfx/releases)** — Open-source VST3 LFO generator (also on [nulljsfx.tech](https://nulljsfx.tech/plugins/midi-lfo/)).
+5. **[BlackHole 2ch](https://existential.audio/blackhole/)** — Free macOS virtual audio driver (or install via [GitHub](https://github.com/existentialaudio/blackhole) / `brew install blackhole-2ch`).
 
 > **macOS Gatekeeper Tip:** If macOS blocks the un-notarized NULL JSFX installer or `.vst3` files, open **Terminal** and run:
 > ```bash
