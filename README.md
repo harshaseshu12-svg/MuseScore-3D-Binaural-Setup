@@ -55,3 +55,31 @@ Because MuseScore Studio renders offline exports faster than real time (which br
 3. Open **QuickTime Player** > **File > New Audio Recording**, click the **`v`** arrow next to the Record button, select **`BlackHole 2ch`**, and set Quality to **Maximum**.
 4. Click **Record** in QuickTime, press **Spacebar** in MuseScore Studio to play through your piece, then click **Stop** and save.
 5. Switch MuseScore's **Output Device** back to your headphones when finished.
+
+
+## Troubleshooting
+
+* **Plugins don't show up in MuseScore Studio's Mixer:**
+  * Open **MuseScore Studio > Settings > General** (or **Preferences**) and rescan your VST3 plugin folders.
+  * Ensure the `.vst3` files are installed in `/Library/Audio/Plug-Ins/VST3` (system-wide) rather than a custom folder.
+  * If macOS blocks an un-notarized plugin (like NULL JSFX), clear the quarantine flag in Terminal:
+    ```bash
+    sudo xattr -cr "/Library/Audio/Plug-Ins/VST3/NULL JSFX"
+    ```
+
+* **Audio plays in mono or normal stereo with no 3D spatial effect:**
+  * Inside **KV-Element-FX**, verify that the two green bottom pins of **Audio In** are connected to the first two green top pins of **dearVR PRO 2**, and that dearVR PRO 2's outputs are routed to **Audio Out**.
+  * Open **dearVR PRO 2** and confirm **Output Format** is set to **Binaural (2CH)** (not Ambisonics or Speaker layouts).
+  * Make sure MuseScore's built-in **Reverb** send is turned off (gray) on that mixer channel, as stock stereo reverb can wash out binaural localization cues.
+
+* **The sound isn't orbiting automatically (LFO isn't moving Azimuth):**
+  * Open **Audio MIDI Setup > Window > Show MIDI Studio** (`Cmd + 2`), double-click **IAC Driver**, and confirm **Device is online** is checked.
+  * In **KV-Element-FX**, verify that **MIDI LFO** is wired into the **Controllers / MIDI In** node and that both are set to the same MIDI channel (e.g., Channel 1).
+
+* **Multiple orbiting tracks collide or follow the exact same path:**
+  * Each orbiting instance of **KV-Element-FX** needs its own MIDI channel so the LFOs don't overwrite each other. On your second track, change both the **MIDI LFO** output and the **Controllers** mapping to **Channel 2** (Channel 3 for a third track, and so on).
+
+* **Recorded audio has clicks, pops, or no sound in QuickTime:**
+  * Confirm **BlackHole 2ch** is selected as both the **Output Device** in MuseScore Studio and the microphone input in QuickTime Player.
+  * If you hear crackles during playback, open **MuseScore Studio > Settings > Audio & MIDI** and increase the **Buffer Size** (e.g., to `512` or `1024` samples) to give the spatializer plugins extra processing headroom.
+  * Remember to switch MuseScore's Output Device back to your headphones when you are done recording, as BlackHole routes audio silently to QuickTime.
