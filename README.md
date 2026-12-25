@@ -8,7 +8,7 @@ Bring full 3D headphone panning and automated circular orbits into **MuseScore S
 
 ## What Is Included in This Kit
 * **`s1(2).els`**: A pre-wired Kushview Element session with `dearVR PRO 2`, `MIDI LFO`, and `IAC Driver` controller mappings ready to load.
-* **`3D-Orbit-Starter.mscz`** *(optional)*: A starter MuseScore Studio template with `KV-Element-FX` already loaded on a track and default reverb bypassed.
+* **`dem-dlb-atmos-p1.mscz`** *(optional)*: A starter MuseScore Studio template with `KV-Element-FX` already loaded on a track and default reverb bypassed.
 
 ---
 
