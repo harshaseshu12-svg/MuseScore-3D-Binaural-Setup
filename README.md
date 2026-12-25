@@ -83,3 +83,6 @@ Because MuseScore Studio renders offline exports faster than real time (which br
   * Confirm **BlackHole 2ch** is selected as both the **Output Device** in MuseScore Studio and the microphone input in QuickTime Player.
   * If you hear crackles during playback, open **MuseScore Studio > Settings > Audio & MIDI** and increase the **Buffer Size** (e.g., to `512` or `1024` samples) to give the spatializer plugins extra processing headroom.
   * Remember to switch MuseScore's Output Device back to your headphones when you are done recording, as BlackHole routes audio silently to QuickTime.
+## Thanks to the free open-source tools that made this possible:
+    The creators of:
+    dearVR PRO 2, Kushview Element, MIDI LFO, and BlackHole 2ch.
