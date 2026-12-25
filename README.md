@@ -51,6 +51,7 @@ Bring full 3D headphone panning and automated circular orbits into **MuseScore S
 ## Step 4: Record Your 3D Binaural Mix (Real-Time Capture)
 Because MuseScore Studio renders offline exports faster than real time (which breaks wrapper plugins and wall-clock LFO speeds), capture your mix in real time:
 1. In **MuseScore Studio > Preferences > Audio & MIDI**, set **Output Device** to **`BlackHole 2ch`**.
-2. Open **QuickTime Player** > **File > New Audio Recording**, click the **`v`** arrow next to the Record button, select **`BlackHole 2ch`**, and set Quality to **Maximum**.
-3. Click **Record** in QuickTime, press **Spacebar** in MuseScore Studio to play through your piece, then click **Stop** and save.
-4. Switch MuseScore's **Output Device** back to your headphones when finished.
+2. In System Settings, find Microphone. Then, select **`BlackHole 2ch`**.
+3. Open **QuickTime Player** > **File > New Audio Recording**, click the **`v`** arrow next to the Record button, select **`BlackHole 2ch`**, and set Quality to **Maximum**.
+4. Click **Record** in QuickTime, press **Spacebar** in MuseScore Studio to play through your piece, then click **Stop** and save.
+5. Switch MuseScore's **Output Device** back to your headphones when finished.
