@@ -1,2 +1,56 @@
-# MuseScore-3D-Binaural-Setup
-This repo will let you run a full 3D binaural workflow in MuseScore Studio. It is preferable to use the latest versions of all software.
+# MuseScore-3D-Binaural-Setup-MACOS
+This repo will teach you. run a full 3D binaural workflow in MuseScore Studio. It is preferable to use the latest versions of all software.
+
+
+# Free 3D Binaural Spatial Audio Kit for MuseScore Studio (macOS)
+
+Bring full 3D headphone panning and automated circular orbits into **MuseScore Studio** using 100% free tools—no paid DAWs or spatial audio subscriptions required.
+
+## What Is Included in This Kit
+* **`s1(2).els`**: A pre-wired Kushview Element session with `dearVR PRO 2`, `MIDI LFO`, and `IAC Driver` controller mappings ready to load.
+* **`3D-Orbit-Starter.mscz`** *(optional)*: A starter MuseScore Studio template with `KV-Element-FX` already loaded on a track and default reverb bypassed.
+
+---
+
+## Step 1: Download & Install the 4 Free Tools
+1. **[MuseScore Studio](https://musescore.org)** — Free notation & playback host.
+2. **[dearVR PRO 2](https://sennheiser.com)** *(by Dear Reality / Sennheiser)* — Free 3D binaural spatializer plugin (VST3/AU).
+3. **[Kushview Element](https://kushview.net)** — Free modular VST3/AU wrapper (`KV-Element-FX`) that hosts `dearVR PRO 2` and the LFO inside MuseScore.
+4. **[MIDI LFO (NULL JSFX)](https://github.com)** — Free open-source VST3 LFO generator that drives the continuous 360° orbit.
+5. **[BlackHole 2ch](https://existential.audio)** — Free virtual audio loopback driver used to record MuseScore's live 3D playback in real time.
+
+> **macOS Gatekeeper Tip:** If macOS blocks the un-notarized NULL JSFX installer or `.vst3` files, open **Terminal** and run:
+> ```bash
+> sudo xattr -cr "/Library/Audio/Plug-Ins/VST3/NULL JSFX"
+> ```
+
+---
+
+## Step 2: One-Time macOS Virtual MIDI Setup
+1. Open **Audio MIDI Setup** (`Cmd + Space` → `Audio MIDI Setup`).
+2. In the top menu bar, click **Window > Show MIDI Studio** (`Cmd + 2`).
+3. Double-click **IAC Driver**, check **Device is online**, and click **Apply**.
+
+---
+
+## Step 3: Load the Orbit Session Into MuseScore Studio
+1. Open your score in **MuseScore Studio** and open the **Mixer** (`F10`).
+2. On the instrument strip you want to orbit in 3D:
+   * Turn off MuseScore's built-in **Reverb** send (set the blue circle to gray).
+   * Click an **FX** slot and load **VST3 > Kushview > KV-Element-FX**.
+3. Inside `KV-Element-FX`:
+   * Click **SESSION > `≡` > Open Session...** and select **`s1(2).els`**.
+   * Connect the **two green bottom pins of `Audio In`** to the **first two green top pins of `dearVR PRO 2`**.
+4. **Customize your orbit live:**
+   * Double-click **`MIDI LFO`** to adjust **Rate (Hz)** (orbit speed), **Shape** (`Saw Up` = clockwise circle, `Sine` = back-and-forth sweep), and **Depth**.
+   * Double-click **`dearVR PRO 2`** to adjust **Elevation** (height), **Distance**, and **Virtual Acoustics** (room size). Keep **Output Format** on **`Binaural (2CH)`**.
+5. **Tip for multiple orbiting instruments:** Put `KV-Element-FX` on a second track and change its `MIDI LFO` and `Controllers` mapping to **Channel 2** so they don't share Channel 1. For stationary instruments, load `dearVR PRO 2` directly into the Mixer slot without Element.
+
+---
+
+## Step 4: Record Your 3D Binaural Mix (Real-Time Capture)
+Because MuseScore Studio renders offline exports faster than real time (which breaks wrapper plugins and wall-clock LFO speeds), capture your mix in real time:
+1. In **MuseScore Studio > Preferences > Audio & MIDI**, set **Output Device** to **`BlackHole 2ch`**.
+2. Open **QuickTime Player** > **File > New Audio Recording**, click the **`v`** arrow next to the Record button, select **`BlackHole 2ch`**, and set Quality to **Maximum**.
+3. Click **Record** in QuickTime, press **Spacebar** in MuseScore Studio to play through your piece, then click **Stop** and save.
+4. Switch MuseScore's **Output Device** back to your headphones when finished.
