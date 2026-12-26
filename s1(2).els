@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Session version="1" name="s1(2)" tempo="120.0" notes="" beatsPerBar="4"
+         beatDivisor="2">
+  <graphs active="0">
+    <Node version="1" type="Graph" uuid="c546a9aff00d4fceadce1791fca5bcbf"
+          name="Graph" bypass="0" persistent="1" renderMode="single" keyStart="0"
+          keyEnd="127" transpose="0" delayCompensation="0" tempo="120.0">
+      <nodes>
+        <Node id="1" format="Internal" identifier="audio.input" type="plugin"
+              name="" relativeX="0.3097014925373134" relativeY="0.1514382402707276"
+              pluginIdentifierString="Internal--da9d27b2-0" uuid="9e18cbcb66524f0496f6297ca8fe24c6"
+              bypass="0" persistent="1" renderMode="single" keyStart="0" keyEnd="127"
+              transpose="0" delayCompensation="0.0" tempo="120.0" x="204.0"
+              y="158.0" midiProgram="0" globalMidiPrograms="0" midiProgramsEnabled="0"
+              mute="0" muteInput="0" midiProgramsState="" oversamplingFactor="1"
+              enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block displayMode="compact" portAlignment="before"/>
+          </ui>
+          <ports>
+            <Port index="0" channel="0" type="audio" name="Audio In 1" symbol="audio_in_1"
+                  flow="output" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+        <Node id="3" format="Internal" identifier="midi.input" type="plugin"
+              name="" relativeX="0.75" relativeY="0.25" pluginIdentifierString="Internal--6e34cabd-0"
+              uuid="215e95ca8a1543b38d24fc99c470b7ed" bypass="0" persistent="1"
+              renderMode="single" keyStart="0" keyEnd="127" transpose="0" delayCompensation="0.0"
+              tempo="120.0" x="648.0" y="142.0" midiProgram="0" globalMidiPrograms="0"
+              midiProgramsEnabled="0" mute="0" muteInput="0" midiProgramsState=""
+              oversamplingFactor="1" enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block displayMode="compact" portAlignment="before"/>
+          </ui>
+          <ports>
+            <Port index="0" channel="0" type="midi" name="MIDI In 1" symbol="midi_in_1"
+                  flow="output" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+        <Node id="4" format="Internal" identifier="midi.output" type="plugin"
+              name="" relativeX="0.75" relativeY="0.75" pluginIdentifierString="Internal--6306046e-0"
+              uuid="b00ab6e9680d42c3bb1c39745684226d" bypass="0" persistent="1"
+              renderMode="single" keyStart="0" keyEnd="127" transpose="0" delayCompensation="0.0"
+              tempo="120.0" x="648.0" y="468.0" midiProgram="0" globalMidiPrograms="0"
+              midiProgramsEnabled="0" mute="0" muteInput="0" midiProgramsState=""
+              oversamplingFactor="1" enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block displayMode="compact" portAlignment="before"/>
+          </ui>
+          <ports>
+            <Port index="0" channel="0" type="midi" name="MIDI Out 1" symbol="midi_out_1"
+                  flow="input" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+        <Node id="6" format="Element" identifier="element.midiInputDevice"
+              type="plugin" name="IAC Driver Bus 1" relativeX="0.5597014925373134"
+              relativeY="0.1988155668358714" pluginIdentifierString="Element--be855ded-0"
+              uuid="cbb61299f29647d6b65146809c3e059d" bypass="0" persistent="1"
+              renderMode="single" keyStart="0" keyEnd="127" transpose="0" delayCompensation="0.0"
+              tempo="120.0" x="404.0" y="205.0" state="156.VMjLgLI....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOyQWXzUFHo4Fb0QGQkYWZiUVOhDiHfPVY1k1Xk4TXsUVOhjTPCABQxklckIGHBU2bfDiHfjFYk4FcoYVZkIWOhzRL0HCMwXyLyXiLfzhLybSL2TyLyPiHfzVZjkFSgQWYtMVd8HBLt.iHu3C."
+              programState="156.VMjLgLI....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOyQWXzUFHo4Fb0QGQkYWZiUVOhDiHfPVY1k1Xk4TXsUVOhjTPCABQxklckIGHBU2bfDiHfjFYk4FcoYVZkIWOhzRL0HCMwXyLyXiLfzhLybSL2TyLyPiHfzVZjkFSgQWYtMVd8HBLt.iHu3C."
+              program="1" midiProgram="0" globalMidiPrograms="0" midiProgramsEnabled="0"
+              mute="0" muteInput="0" midiProgramsState="" oversamplingFactor="1"
+              enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block portAlignment="before"/>
+          </ui>
+          <buses>
+            <inputs>
+              <AudioChannelSet arrangement=""/>
+            </inputs>
+            <outputs>
+              <AudioChannelSet arrangement=""/>
+            </outputs>
+          </buses>
+          <ports>
+            <Port index="0" channel="0" type="midi" name="MIDI" symbol="midi_out_0"
+                  flow="output" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+        <Node id="7" format="Element" identifier="element.midiOutputDevice"
+              type="plugin" name="IAC Driver Bus 1" relativeX="0.4101731601731602"
+              relativeY="0.5025380710659898" pluginIdentifierString="Element--5833892a-0"
+              uuid="01fc4b56dd074bd282ab3bbf1d1a6c29" bypass="0" persistent="1"
+              renderMode="single" keyStart="0" keyEnd="127" transpose="0" delayCompensation="0.0"
+              tempo="120.0" x="333.0" y="564.0" state="155.VMjLgHI....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOyQWXzUFHo4Fb0QGQkYWZiUVOh.iHfPVY1k1Xk4TXsUVOhjTPCABQxklckIGHBU2bfDiHfjFYk4FcoYVZkIWOhzRL0HCMwXyLyXiLfTCM1byMxTSMzHBHskFYowTXzUlaikWOh.iKvHxK9.."
+              programState="155.VMjLgHI....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOyQWXzUFHo4Fb0QGQkYWZiUVOh.iHfPVY1k1Xk4TXsUVOhjTPCABQxklckIGHBU2bfDiHfjFYk4FcoYVZkIWOhzRL0HCMwXyLyXiLfTCM1byMxTSMzHBHskFYowTXzUlaikWOh.iKvHxK9.."
+              program="1" midiProgram="0" globalMidiPrograms="0" midiProgramsEnabled="0"
+              mute="0" muteInput="0" midiProgramsState="" oversamplingFactor="1"
+              enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block portAlignment="before"/>
+          </ui>
+          <buses>
+            <inputs>
+              <AudioChannelSet arrangement=""/>
+            </inputs>
+            <outputs>
+              <AudioChannelSet arrangement=""/>
+            </outputs>
+          </buses>
+          <ports>
+            <Port index="0" channel="0" type="midi" name="MIDI" symbol="midi_in_0"
+                  flow="input" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+        <Node id="9" format="CLAP" identifier="tech.nulljsfx.midi_lfo:/Users/harshavardhan/Library/Audio/Plug-Ins/CLAP/NULL JSFX/null_jsfx_midi_lfo.clap"
+              type="plugin" name="MIDI LFO" relativeX="0.5385572139303483"
+              relativeY="0.3697123519458545" pluginIdentifierString="CLAP-MIDI LFO-94e69a93-0"
+              uuid="4f6edbca10fe4092a2b3131f85a15f27" bypass="0" persistent="1"
+              renderMode="single" keyStart="0" keyEnd="127" transpose="0" delayCompensation="0.0"
+              tempo="120.0" x="388.0" y="407.0" windowX="1601" windowY="309"
+              windowVisible="1" state="170.e8EYvY1WvElbg0VYzUlby8kXkcVZt80W.LGZgAWY.HC.ykmaiA.L.HWXzUF.v3hLv.CLv.CLvHSN3..ak41YzgF.0..bnE1bkA.L.PVYyQWZtEFco8la..C.iM1WtUWahUlb.DC.igVXt4VYrAPL.zVZtA.L.zVX3APLv.C.xUFcxk1YmUlb..C.yUVYjAPL.70WjAmYeAWXxEVakQWYxM2Wk4FYe8E.9C."
+              midiProgram="0" globalMidiPrograms="0" midiProgramsEnabled="0"
+              mute="0" muteInput="0" midiProgramsState="52.3o8Jnn7SunDysXFXfQFK.BaFXjY3rXkQF.BxKwbSkAFYhUFJtjDKAHKVX0.8XfA.h2YCaB"
+              oversamplingFactor="1" enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block hiddenPorts="control_in_1,control_in_2,control_in_3,control_in_4,control_in_5,control_in_6,control_in_7,control_in_8,control_in_9,control_in_10,control_in_11,control_in_12"
+                   portAlignment="before"/>
+          </ui>
+          <ports>
+            <Port index="0" channel="0" type="control" name="Control In 1" symbol="control_in_1"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="1" channel="1" type="control" name="Control In 2" symbol="control_in_2"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="2" channel="2" type="control" name="Control In 3" symbol="control_in_3"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="3" channel="3" type="control" name="Control In 4" symbol="control_in_4"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="4" channel="4" type="control" name="Control In 5" symbol="control_in_5"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="5" channel="5" type="control" name="Control In 6" symbol="control_in_6"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="6" channel="6" type="control" name="Control In 7" symbol="control_in_7"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="7" channel="7" type="control" name="Control In 8" symbol="control_in_8"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="8" channel="8" type="control" name="Control In 9" symbol="control_in_9"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="9" channel="9" type="control" name="Control In 10" symbol="control_in_10"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="10" channel="10" type="control" name="Control In 11" symbol="control_in_11"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="11" channel="11" type="control" name="Control In 12" symbol="control_in_12"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="12" channel="0" type="audio" name="Audio In 1" symbol="audio_in_1"
+                  flow="input" hiddenOnBlock="0"/>
+            <Port index="13" channel="1" type="audio" name="Audio In 2" symbol="audio_in_2"
+                  flow="input" hiddenOnBlock="0"/>
+            <Port index="14" channel="0" type="audio" name="Audio Out 1" symbol="audio_out_1"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="15" channel="1" type="audio" name="Audio Out 2" symbol="audio_out_2"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="16" channel="0" type="midi" name="MIDI In 1" symbol="midi_in_1"
+                  flow="input" hiddenOnBlock="0"/>
+            <Port index="17" channel="0" type="midi" name="MIDI Out 1" symbol="midi_out_1"
+                  flow="output" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+        <Node id="2" format="Internal" identifier="audio.output" type="plugin"
+              name="" pluginIdentifierString="Internal--83a94619-0" uuid="485a8aa493994a08961526b3e7c864e8"
+              bypass="0" persistent="1" renderMode="single" keyStart="0" keyEnd="127"
+              transpose="0" delayCompensation="0.0" tempo="120.0" x="220.0"
+              y="469.0" midiProgram="0" globalMidiPrograms="0" midiProgramsEnabled="0"
+              mute="0" muteInput="0" midiProgramsState="" oversamplingFactor="1"
+              relativeX="0.3320802005012531" relativeY="0.4145516074450085"
+              enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block displayMode="compact" portAlignment="before" hiddenPorts=""/>
+          </ui>
+          <arcs/>
+          <ports>
+            <Port index="0" channel="0" type="audio" name="Audio Out 1" symbol="audio_out_1"
+                  flow="input" hiddenOnBlock="0"/>
+            <Port index="1" channel="1" type="audio" name="Audio Out 2" symbol="audio_out_2"
+                  flow="input" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+        <Node id="11" format="AudioUnit" identifier="AudioUnit:Effects/aufx,Drp2,DEAR"
+              type="plugin" name="dearVR PRO 2" relativeX="0.5388471177944862"
+              relativeY="0.2935702199661591" pluginIdentifierString="AudioUnit-dearVR PRO 2-79008575-61425718"
+              uuid="72f4201732cd4480999e57de00de3a67" bypass="0" persistent="1"
+              renderMode="single" keyStart="0" keyEnd="127" transpose="0" delayCompensation="0.0"
+              tempo="120.0" x="286.0" y="317.0" windowX="1280" windowY="533"
+              windowVisible="1" state="1559.hAGaoMGcv.C1AHv.DTfAGfPBJrvDTTgEWvUag4VclE1XzUmbkIGUjEFcgwUYrUVak4Fcs3VXsU1UyUmXzkGbkckckI2bo8laTQWdvU1WP7fZ0MVYPwVcmklaSQWXzUFUtEVakIAQEEjTOEQ.j...............i.....C.........w7C.......fL+........LSOFKpq....z7C.......PM+........XyOLvby....27CSL2L....N9vlSDC...jSOJSOd..fAe........X.H8z0Ka...FDxO.B....fAh7Cf.....XvH+vDyMC..FPxO.B....fAk........XfI+.H.....FbxOLwby..fAn7Cf.....XfO........F7C.......fA.4yN6xK..XPP8TmvOB..FHjOQFQD..fAC4ChHlH..X.Q9r6t7B..FTjOyNyL..fAFA.......XvQ........FzE.......fAd4ipptJ..XvW+vDyMC..F.F.......fAgA....fzLzfCQDULQISzO.QTvTURtAWczE8CRX0S0QGb0QmDDIGbx.A.RDVclg2SQLv+VMjLgX+....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BODUTPRYkTPwTUGkjSSQUPTUDHOUGcvUGcM8FYk0iHv3BLxPCLv.CLv.iLvfiMwXiL1HBHC81axQVZtEFckMUdyQWYs0iHwHBHAoWZsUGcn0iHv3RMvLSNybCLvTSN4XyMvPSLvDSM1HBHEwVY1EFco8la8HBLtTiHfPTZyQWXtMVY8HBLt.SN1jCN4jCN4HCNvbCLvXCNyTSNzHBHX0iHv3RMh.RV8HBLtTiHfnUOh.iK0TCLv.CLvDSL4HCL4HCN4TSMvfiHfPTZxU1XzcTXo4VOh.iK3.CLv.CLvDSL4HCL4HCN4TSMvfiHfDjdo0Vczg1TiEFak0iHv3hLy.yM1jiLvHSLwLSL0DSM0.iL4HBHDk1bzElaiU1TiEFak0iHv3BL4jCL4jCL4jiMyXCL2bCN3.CN0jiHf7zXiwVcyk1at0iHvHBHVklbzUWXrEzXuU2bzk1Xy0iHv3BL0PCLv.CLvDCMv.yMvjSL0HiLxHiHfH0au01TooWY8HRLh.hTkYWYxI1SN0iHwHBHRUlckImXGEVZt0iHv3BNv.CLv.CLwDSNx.SNxfSN0TCL3HBHRUlckImXL81cPE1by0iHwHBHRUlckImXHk1YnAUXyMWOh.iHfHUYlwVYiQWZu41SN0iHwHBHRUlYrU1Xzk1atcTXo4VOh.iK3.CLv.CLvDSL4HCL4HCN4TSMvfiHfHUYlwVYiQWZu4FSucGTgM2b8HRLh.hTkYFakMFco8laHk1YnAUXyMWOh.iHfHUYgwFUo0VYAUmbgwVZ5EFco8la8HBLh.BUuA2UgwFa8HBLtDCNyLyLyLyL2LCL1jyM1LSL3LiMh.hPuQGcu01UgwFa8HBLt.SM4jSN4jSN3XSM3fSN0PSNxTSMzHBHFI2atQ2UgwFa8HBLtHCNyLyLyLyLwLCM1TSLwfCMvfiLh.hPgM1ZWEFar0iHv3hL1XiM1XiM3.SM2PCMwbSLwPiL1HBHLUlYzcUXrwVOh.iKyXiM1XiM1bCM1DyL4TiL1LiM2HiHfHUZmgFcWEFar0iHv3xLzjSN4jSN4PCLyjSMyTSMxHCM1HBHBkGbgM2b8HBLh.hPgM2bB81ayQWOh.iHf.UYxY1ax0VXtMVYM8FYk0iHvHBHSQWYxU1aWkFYzgVOh.iKyLyLyLyLyPyLxXyMzPCL2jSM4HBHME1bzUlbGEVZt0iHv3BNv.CLv.CLwDSNx.SNxfSN0TCL3HBHLYVYGEVZt0iHvHBHCwVXxkFc40iHvHBH3kGTgQlUoU1c8HBLh.Bd4AUXjo0au0VOhHiHu3C.XUkazkFcrUFY.f..Y.fI.rB.3..P.fD.MAvW.PF.oEPjAXY.XFflAzY.eFPoAfZ.uF.sAXa.6Vfu........BD..........X...................EbL"
+              programState="1559.hAGaoMGcv.C1AHv.DTfAGfPBJrvDTTgEWvUag4VclE1XzUmbkIGUjEFcgwUYrUVak4Fcs3VXsU1UyUmXzkGbkckckI2bo8laTQWdvU1WP7fZ0MVYPwVcmklaSQWXzUFUtEVakIAQEEjTOEQ.j...............i.....C.........w7C.......fL+........LSOFKpq....z7C.......PM+........XyOLvby....27CSL2L....N9vlSDC...jSOJSOd..fAe........X.H8z0Ka...FDxO.B....fAh7Cf.....XvH+vDyMC..FPxO.B....fAk........XfI+.H.....FbxOLwby..fAn7Cf.....XfO........F7C.......fA.4yN6xK..XPP8TmvOB..FHjOQFQD..fAC4ChHlH..X.Q9r6t7B..FTjOyNyL..fAFA.......XvQ........FzE.......fAd4ipptJ..XvW+vDyMC..F.F.......fAgA....fzLzfCQDULQISzO.QTvTURtAWczE8CRX0S0QGb0QmDDIGbx.A.RDVclg2SQLv+VMjLgX+....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BODUTPRYkTPwTUGkjSSQUPTUDHOUGcvUGcM8FYk0iHv3BLxPCLv.CLv.iLvfiMwXiL1HBHC81axQVZtEFckMUdyQWYs0iHwHBHAoWZsUGcn0iHv3RMvLSNybCLvTSN4XyMvPSLvDSM1HBHEwVY1EFco8la8HBLtTiHfPTZyQWXtMVY8HBLt.SN1jCN4jCN4HCNvbCLvXCNyTSNzHBHX0iHv3RMh.RV8HBLtTiHfnUOh.iK0TCLv.CLvDSL4HCL4HCN4TSMvfiHfPTZxU1XzcTXo4VOh.iK3.CLv.CLvDSL4HCL4HCN4TSMvfiHfDjdo0Vczg1TiEFak0iHv3hLy.yM1jiLvHSLwLSL0DSM0.iL4HBHDk1bzElaiU1TiEFak0iHv3BL4jCL4jCL4jiMyXCL2bCN3.CN0jiHf7zXiwVcyk1at0iHvHBHVklbzUWXrEzXuU2bzk1Xy0iHv3BL0PCLv.CLvDCMv.yMvjSL0HiLxHiHfH0au01TooWY8HRLh.hTkYWYxI1SN0iHwHBHRUlckImXGEVZt0iHv3BNv.CLv.CLwDSNx.SNxfSN0TCL3HBHRUlckImXL81cPE1by0iHwHBHRUlckImXHk1YnAUXyMWOh.iHfHUYlwVYiQWZu41SN0iHwHBHRUlYrU1Xzk1atcTXo4VOh.iK3.CLv.CLvDSL4HCL4HCN4TSMvfiHfHUYlwVYiQWZu4FSucGTgM2b8HRLh.hTkYFakMFco8laHk1YnAUXyMWOh.iHfHUYgwFUo0VYAUmbgwVZ5EFco8la8HBLh.BUuA2UgwFa8HBLtDCNyLyLyLyL2LCL1jyM1LSL3LiMh.hPuQGcu01UgwFa8HBLt.SM4jSN4jSN3XSM3fSN0PSNxTSMzHBHFI2atQ2UgwFa8HBLtHCNyLyLyLyLwLCM1TSLwfCMvfiLh.hPgM1ZWEFar0iHv3hL1XiM1XiM3.SM2PCMwbSLwPiL1HBHLUlYzcUXrwVOh.iKyXiM1XiM1bCM1DyL4TiL1LiM2HiHfHUZmgFcWEFar0iHv3xLzjSN4jSN4PCLyjSMyTSMxHCM1HBHBkGbgM2b8HBLh.hPgM2bB81ayQWOh.iHf.UYxY1ax0VXtMVYM8FYk0iHvHBHSQWYxU1aWkFYzgVOh.iKyLyLyLyLyPyLxXyMzPCL2jSM4HBHME1bzUlbGEVZt0iHv3BNv.CLv.CLwDSNx.SNxfSN0TCL3HBHLYVYGEVZt0iHvHBHCwVXxkFc40iHvHBH3kGTgQlUoU1c8HBLh.Bd4AUXjo0au0VOhHiHu3C.XUkazkFcrUFY.f..Y.fI.rB.3..P.fD.MAvW.PF.oEPjAXY.XFflAzY.eFPoAfZ.uF.sAXa.6Vfu........BD..........X...................EbL"
+              program="-1" midiProgram="0" globalMidiPrograms="0" midiProgramsEnabled="0"
+              mute="0" muteInput="0" midiProgramsState="52.3o8Jnn7SunDysXFXfQFK.BaFXjY3rXkQF.BxKwbSkAFYhUFJtjDKAHKVX0.8XfA.h2YCaB"
+              oversamplingFactor="1" enabled="1">
+          <nodes/>
+          <scripts/>
+          <ui>
+            <Block hiddenPorts="control_0,control_1,control_2,control_3,control_4,control_5,control_6,control_7,control_8,control_9,control_10,control_11,control_12,control_13,control_14,control_15,control_16,control_17,control_18,control_19,control_20,control_21,control_22,control_23,control_24,control_25,control_26,control_27,control_28,control_29,control_30,control_31,control_32,control_33,control_34"
+                   portAlignment="before"/>
+          </ui>
+          <buses>
+            <inputs>
+              <AudioChannelSet arrangement="L R"/>
+            </inputs>
+            <outputs>
+              <AudioChannelSet arrangement="1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16"/>
+            </outputs>
+          </buses>
+          <ports>
+            <Port index="0" channel="0" type="audio" name="Input 1" symbol="audio_in_1"
+                  flow="input" hiddenOnBlock="0"/>
+            <Port index="1" channel="1" type="audio" name="Input 2" symbol="audio_in_2"
+                  flow="input" hiddenOnBlock="0"/>
+            <Port index="2" channel="0" type="audio" name="Output 1" symbol="audio_out_1"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="3" channel="1" type="audio" name="Output 2" symbol="audio_out_2"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="4" channel="2" type="audio" name="Output 3" symbol="audio_out_3"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="5" channel="3" type="audio" name="Output 4" symbol="audio_out_4"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="6" channel="4" type="audio" name="Output 5" symbol="audio_out_5"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="7" channel="5" type="audio" name="Output 6" symbol="audio_out_6"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="8" channel="6" type="audio" name="Output 7" symbol="audio_out_7"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="9" channel="7" type="audio" name="Output 8" symbol="audio_out_8"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="10" channel="8" type="audio" name="Output 9" symbol="audio_out_9"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="11" channel="9" type="audio" name="Output 10" symbol="audio_out_10"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="12" channel="10" type="audio" name="Output 11" symbol="audio_out_11"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="13" channel="11" type="audio" name="Output 12" symbol="audio_out_12"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="14" channel="12" type="audio" name="Output 13" symbol="audio_out_13"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="15" channel="13" type="audio" name="Output 14" symbol="audio_out_14"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="16" channel="14" type="audio" name="Output 15" symbol="audio_out_15"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="17" channel="15" type="audio" name="Output 16" symbol="audio_out_16"
+                  flow="output" hiddenOnBlock="0"/>
+            <Port index="18" channel="0" type="control" name="Coordinate System"
+                  symbol="control_0" flow="input" hiddenOnBlock="1"/>
+            <Port index="19" channel="1" type="control" name="Azimuth" symbol="control_1"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="20" channel="2" type="control" name="Elevation" symbol="control_2"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="21" channel="3" type="control" name="Distance" symbol="control_3"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="22" channel="4" type="control" name="X" symbol="control_4"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="23" channel="5" type="control" name="Y" symbol="control_5"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="24" channel="6" type="control" name="Z" symbol="control_6"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="25" channel="7" type="control" name="Direct Gain" symbol="control_7"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="26" channel="8" type="control" name="Azimuth Scale" symbol="control_8"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="27" channel="9" type="control" name="Distance Scale" symbol="control_9"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="28" channel="10" type="control" name="Occlusion" symbol="control_10"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="29" channel="11" type="control" name="Virtual Acoustics"
+                  symbol="control_11" flow="input" hiddenOnBlock="1"/>
+            <Port index="30" channel="12" type="control" name="Room Size" symbol="control_12"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="31" channel="13" type="control" name="Reverb" symbol="control_13"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="32" channel="14" type="control" name="Reverb Gain" symbol="control_14"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="33" channel="15" type="control" name="Reverb Low Pass"
+                  symbol="control_15" flow="input" hiddenOnBlock="1"/>
+            <Port index="34" channel="16" type="control" name="Reverb High Pass"
+                  symbol="control_16" flow="input" hiddenOnBlock="1"/>
+            <Port index="35" channel="17" type="control" name="Reflection" symbol="control_17"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="36" channel="18" type="control" name="Reflection Gain"
+                  symbol="control_18" flow="input" hiddenOnBlock="1"/>
+            <Port index="37" channel="19" type="control" name="Reflection Low Pass"
+                  symbol="control_19" flow="input" hiddenOnBlock="1"/>
+            <Port index="38" channel="20" type="control" name="Reflection High Pass"
+                  symbol="control_20" flow="input" hiddenOnBlock="1"/>
+            <Port index="39" channel="21" type="control" name="Real-time Auralization"
+                  symbol="control_21" flow="input" hiddenOnBlock="1"/>
+            <Port index="40" channel="22" type="control" name="Top Wall" symbol="control_22"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="41" channel="23" type="control" name="Bottom Wall" symbol="control_23"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="42" channel="24" type="control" name="Front Wall" symbol="control_24"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="43" channel="25" type="control" name="Back Wall" symbol="control_25"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="44" channel="26" type="control" name="Left Wall" symbol="control_26"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="45" channel="27" type="control" name="Right Wall" symbol="control_27"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="46" channel="28" type="control" name="Bypass" symbol="control_28"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="47" channel="29" type="control" name="Bass Boost" symbol="control_29"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="48" channel="30" type="control" name="Performance Mode"
+                  symbol="control_30" flow="input" hiddenOnBlock="1"/>
+            <Port index="49" channel="31" type="control" name="Stereo Width" symbol="control_31"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="50" channel="32" type="control" name="Master Gain" symbol="control_32"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="51" channel="33" type="control" name="LFE Gain" symbol="control_33"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="52" channel="34" type="control" name="Clarity" symbol="control_34"
+                  flow="input" hiddenOnBlock="1"/>
+            <Port index="53" channel="0" type="midi" name="MIDI In" symbol="element_midi_input"
+                  flow="input" hiddenOnBlock="0"/>
+          </ports>
+        </Node>
+      </nodes>
+      <scripts/>
+      <ui>
+        <Block/>
+        <GraphEditorView width="1928" height="1063"/>
+      </ui>
+      <arcs>
+        <Arc sourceNode="1" sourcePort="0" destNode="11" destPort="0"/>
+        <Arc sourceNode="9" sourcePort="17" destNode="7" destPort="0"/>
+        <Arc sourceNode="11" sourcePort="2" destNode="2" destPort="0"/>
+        <Arc sourceNode="11" sourcePort="3" destNode="2" destPort="1"/>
+      </arcs>
+      <ports>
+        <Port index="0" channel="0" type="audio" name="Audio In 1" symbol="audio_in_1"
+              flow="input"/>
+        <Port index="1" channel="0" type="audio" name="Audio Out 1" symbol="audio_out_1"
+              flow="output"/>
+        <Port index="2" channel="1" type="audio" name="Audio Out 2" symbol="audio_out_2"
+              flow="output"/>
+        <Port index="3" channel="0" type="midi" name="MIDI In 1" symbol="midi_in_1"
+              flow="input"/>
+        <Port index="4" channel="0" type="midi" name="MIDI Out 1" symbol="midi_out_1"
+              flow="output"/>
+      </ports>
+    </Node>
+  </graphs>
+  <controllers>
+    <Controller version="1" name="New Device" uuid="6605904a4a2c4473868a5add790c66f5"
+                inputDevice="-1524163362 -237175334">
+      <Control version="1" name="Control 1" uuid="37b13aa76ea6463398d4f1d960a6df7e"
+               eventType="controller" momentary="0" eventId="1" midiChannel="0"
+               toggleValue="64" inverseToggle="0" toggleMode="eqorhi"/>
+    </Controller>
+    <Controller version="1" name="New Device" uuid="4766e8c9d475465ebc801e6a48526958"
+                inputDevice="-1524163362 -237175334"/>
+    <Controller version="1" name="New Device" uuid="9eeb95e1ee474926aff3d8a935d7a396"
+                inputDevice="-1524163362 -237175334">
+      <Control version="1" name="Control 1" uuid="f9eb9d09fa744c20a60fadc8bfe73435"
+               eventType="controller" momentary="0" eventId="1" midiChannel="0"
+               toggleValue="64" inverseToggle="0" toggleMode="eqorhi"/>
+    </Controller>
+  </controllers>
+  <maps>
+    <ControllerMap version="1" controller="6605904a4a2c4473868a5add790c66f5" control="37b13aa76ea6463398d4f1d960a6df7e"
+                   node="72f4201732cd4480999e57de00de3a67" parameter="1"/>
+  </maps>
+  <ui content="141.3o8JtjDKIUFXjI+xOkTcMkLKI+hBKyTKmAFikUyLSOiy2BuJIKW71yPcKhrx27J720zBwqxKvD2xNGOcKxzROmDKJPOyMCOyIhzcLrnxO67ip.SxOqBbzsrBp.2xMuHyox.JO6rhrhHC2Sm8oBOpzG8BnJ2MsrxY.jsEPQ4WPpEURloVL8vFY.fDw9Tx"/>
+</Session>
