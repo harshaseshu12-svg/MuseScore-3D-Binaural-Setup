@@ -30,7 +30,7 @@ Automate up to **32 independent 3D sound objects** across **Azimuth**, **Elevati
 2. Double-click **IAC Driver**, check **Device is online**, and click **+** under **Ports** so both **IAC Driver Bus 1** (Objects 1–16) and **IAC Driver Bus 2** (Objects 17–32) exist, then click **Apply**.
 
 ## Step 3: Route & Automate in MuseScore Studio
-1. Launch **Spatial World Automator** first and verify **Bus 1** (`IAC Driver Bus 1`) and **Bus 2** (`IAC Driver Bus 2`) are selected at the top, with **Learn Solo** set to `All (1-3)`.
+1. Launch **Spatial World Automator** first and verify **Bus 1** (`IAC Driver Bus 1`) and **Bus 2** (`IAC Driver Bus 2`) are selected at the top, with **Learn Solo** set to `All (1-3)`. Also make sure "Sync to MS is checked, so it syncs the path to when your score actually starts.
 2. In **MuseScore Studio**, open the **Mixer** (`F10`), turn off MuseScore's built-in **Reverb** send on your moving track, and load **KV-Element-FX** in an FX slot.
 3. Inside `KV-Element-FX`, open **Preferences** (`Cmd + ,`), set **Enable legacy controllers?** to **Yes** under **General**, and check **IAC Driver Bus 1** (and **Bus 2** if using Objects 17–32) under **MIDI > Active MIDI Inputs**.
 4. Load **`python-ch2.els`** via **SESSION > `≡` > Open Session...**, wire **Audio In**'s two green pins to **dearVR PRO 2**'s first two green top pins, and confirm `dearVR PRO 2` is on **Polar** + **Binaural (2CH)**.
