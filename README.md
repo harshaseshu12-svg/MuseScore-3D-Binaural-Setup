@@ -46,7 +46,7 @@ Automate up to **32 independent 3D sound objects** across **Azimuth**, **Elevati
 * **Mapping new channels overwrites the wrong CC:** Switch **Learn Solo** at the top of Spatial World Automator to `CC 1 (Azimuth)`, `CC 2 (Elevation)`, or `CC 3 (Distance)` one at a time while clicking `map` → `Learn` in Element, then switch back to `All (1-3)`.
 * **No 3D spatial effect:** Confirm `dearVR PRO 2` is set to **Binaural (2CH)**, `Audio In` is wired to `dearVR PRO 2`, and MuseScore's built-in Reverb send is grayed out.
 * **Clicks, pops, or silent recording:** Raise MuseScore's audio **Buffer Size** to `512` or `1024` samples and verify `BlackHole 2ch` is selected in both MuseScore and QuickTime.
-* **FYI, the pause and play button on the Spatial Automator app is kinda squished in the top right corner - the text is squashed, and the button itself is very small.
+> **FYI, the pause and play button on the Spatial Automator app is kinda squished in the top right corner** - the text is squashed, and the button itself is very small.
 
 ---
 
